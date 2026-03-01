@@ -1,0 +1,23 @@
+[0;1;32m●[0m mariadb.service - MariaDB 10.11.13 database server
+     Loaded: loaded (]8;;file://server1.rijhub.com/usr/lib/systemd/system/mariadb.service/usr/lib/systemd/system/mariadb.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Tue 2026-01-20 07:37:41 UTC; 8s ago
+       Docs: ]8;;man:mariadbd(8)man:mariadbd(8)]8;;
+             ]8;;https://mariadb.com/kb/en/library/systemd/https://mariadb.com/kb/en/library/systemd/]8;;
+   Main PID: 827677 (mariadbd)
+     Status: "[0;1;36mTaking your SQL requests now...[0m"
+      Tasks: 13 (limit: 14966)
+     Memory: 78.8M (peak: 81.8M)
+        CPU: 299ms
+     CGroup: /system.slice/mariadb.service
+             └─[0;38;5;245m827677 /usr/sbin/mariadbd[0m
+
+Jan 20 07:37:41 server1.rijhub.com mariadbd[827677]: 2026-01-20  7:37:41 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+Jan 20 07:37:41 server1.rijhub.com mariadbd[827677]: 2026-01-20  7:37:41 0 [Note] Plugin 'FEEDBACK' is disabled.
+Jan 20 07:37:41 server1.rijhub.com mariadbd[827677]: 2026-01-20  7:37:41 0 [Warning] You need to use --log-bin to make --expire-logs-days or --binlog-expire-logs-seconds work.
+Jan 20 07:37:41 server1.rijhub.com mariadbd[827677]: 2026-01-20  7:37:41 0 [Note] Server socket created on IP: '127.0.0.1'.
+Jan 20 07:37:41 server1.rijhub.com mariadbd[827677]: 2026-01-20  7:37:41 0 [Note] InnoDB: Buffer pool(s) load completed at 260120  7:37:41
+Jan 20 07:37:41 server1.rijhub.com mariadbd[827677]: 2026-01-20  7:37:41 0 [Note] /usr/sbin/mariadbd: ready for connections.
+Jan 20 07:37:41 server1.rijhub.com mariadbd[827677]: Version: '10.11.13-MariaDB-0ubuntu0.24.04.1'  socket: '/run/mysqld/mysqld.sock'  port: 3306  Ubuntu 24.04
+Jan 20 07:37:41 server1.rijhub.com systemd[1]: Started mariadb.service - MariaDB 10.11.13 database server.
+Jan 20 07:37:41 server1.rijhub.com /etc/mysql/debian-start[827706]: Checking for insecure root accounts.
+Jan 20 07:37:41 server1.rijhub.com /etc/mysql/debian-start[827710]: Triggering myisam-recover for all MyISAM tables and aria-recover for all Aria tables
